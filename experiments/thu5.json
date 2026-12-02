@@ -1,0 +1,10 @@
+{
+  "note": "Tăng lên 400 ảnh mô phỏng (không augment) để xem AP50 thật có tiếp tục tăng so với 200 ảnh không.",
+  "real": 1,
+  "synth": {"count": 400},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
