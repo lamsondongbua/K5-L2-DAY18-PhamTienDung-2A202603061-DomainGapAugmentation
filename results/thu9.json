@@ -1,0 +1,89 @@
+{
+  "name": "thu9",
+  "seed": 0,
+  "config": {
+    "note": "Dán nhiều vật hơn (paste_car 3, paste_person 2) lên thu4 để tăng số vật nhỏ, đặc biệt là person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "all",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 230
+  },
+  "device": "0",
+  "train_seconds": 85,
+  "labels": "6ca189756ee6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 15,
+        "fp": 13,
+        "ap50": 50.0,
+        "recall": 55.6,
+        "precision": 53.6
+      },
+      "car": {
+        "support": 104,
+        "tp": 67,
+        "fp": 28,
+        "ap50": 69.4,
+        "recall": 64.4,
+        "precision": 70.5
+      },
+      "all": {
+        "support": 131,
+        "tp": 82,
+        "fp": 41,
+        "ap50": 59.7,
+        "recall": 62.6,
+        "precision": 66.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

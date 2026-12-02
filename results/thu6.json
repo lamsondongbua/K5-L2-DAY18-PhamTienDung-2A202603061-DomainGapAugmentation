@@ -1,0 +1,89 @@
+{
+  "name": "thu6",
+  "seed": 0,
+  "config": {
+    "note": "Tăng số bước train lên 800 trên cấu hình thu4 vì 400 bước có thể chưa đủ cho dữ liệu augment.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "all",
+      "paste_car": 1,
+      "paste_person": 1
+    },
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 230
+  },
+  "device": "0",
+  "train_seconds": 136,
+  "labels": "6ca189756ee6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 19,
+        "fp": 11,
+        "ap50": 62.0,
+        "recall": 70.4,
+        "precision": 63.3
+      },
+      "car": {
+        "support": 104,
+        "tp": 64,
+        "fp": 23,
+        "ap50": 70.5,
+        "recall": 61.5,
+        "precision": 73.6
+      },
+      "all": {
+        "support": 131,
+        "tp": 83,
+        "fp": 34,
+        "ap50": 66.2,
+        "recall": 63.4,
+        "precision": 70.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

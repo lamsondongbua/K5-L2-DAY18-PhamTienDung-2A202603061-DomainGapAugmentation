@@ -1,0 +1,89 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Thêm augmentation nâng cao (mosaic và dán xe, người từ simulator) lên thu3 để tăng số vật nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "all",
+      "paste_car": 1,
+      "paste_person": 1
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 230
+  },
+  "device": "0",
+  "train_seconds": 83,
+  "labels": "6ca189756ee6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 15,
+        "fp": 13,
+        "ap50": 53.4,
+        "recall": 55.6,
+        "precision": 53.6
+      },
+      "car": {
+        "support": 104,
+        "tp": 67,
+        "fp": 24,
+        "ap50": 71.9,
+        "recall": 64.4,
+        "precision": 73.6
+      },
+      "all": {
+        "support": 131,
+        "tp": 82,
+        "fp": 37,
+        "ap50": 62.7,
+        "recall": 62.6,
+        "precision": 68.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}
