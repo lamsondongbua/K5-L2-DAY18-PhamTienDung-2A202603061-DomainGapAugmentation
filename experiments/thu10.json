@@ -1,0 +1,24 @@
+{
+  "note": "Chỉ lấy ảnh synthetic ban ngày (night 0) trên thu4 vì ảnh thật chủ yếu chụp ban ngày.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "all",
+    "paste_car": 1,
+    "paste_person": 1
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

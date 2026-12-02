@@ -1,0 +1,23 @@
+{
+  "note": "Dán nhiều vật hơn (paste_car 3, paste_person 2) lên thu4 để tăng số vật nhỏ, đặc biệt là person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "all",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

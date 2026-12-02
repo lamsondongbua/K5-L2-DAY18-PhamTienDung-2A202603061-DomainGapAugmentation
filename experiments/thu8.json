@@ -1,0 +1,23 @@
+{
+  "note": "Đổi imgsz từ 480 lên 640 trên cấu hình thu4 để vật nhỏ ở xa rõ hơn khi train.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "all",
+    "paste_car": 1,
+    "paste_person": 1
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

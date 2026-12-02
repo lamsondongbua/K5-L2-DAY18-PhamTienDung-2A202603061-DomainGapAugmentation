@@ -1,0 +1,23 @@
+{
+  "note": "Tăng số bước train lên 800 trên cấu hình thu4 vì 400 bước có thể chưa đủ cho dữ liệu augment.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "all",
+    "paste_car": 1,
+    "paste_person": 1
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

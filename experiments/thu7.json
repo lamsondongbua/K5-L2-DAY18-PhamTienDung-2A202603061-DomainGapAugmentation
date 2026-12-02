@@ -1,0 +1,24 @@
+{
+  "note": "Thêm style hist (mượn phân bố màu từ ảnh train thật) lên thu4 để thu hẹp khác biệt màu giữa synthetic và ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "all",
+    "paste_car": 1,
+    "paste_person": 1,
+    "style": "hist"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
